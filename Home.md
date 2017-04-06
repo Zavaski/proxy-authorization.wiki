@@ -36,10 +36,16 @@ solicitações de autenticações e mudanças de perfil dos usuários.
 
 Artefatos: Para este estudo de caso é requisitado que seja realizada a Análise e Projeto do
 Sistema, onde constam os seguintes artefatos:
+
  Protótipo de Tela da Aplicação Central
+
  Diagrama de Classes (Domínio)
+
  Diagrama de Classes (Arquitetura)
+
  Diagrama de Sequência (Fluxo de Autenticação completo)
+
  Diagrama de Componentes
+
  Diagrama de Implantação
-Todos os artefatos devem ser elaborados e disponibilizados no GitHub
+
