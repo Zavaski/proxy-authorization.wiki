@@ -4,7 +4,7 @@ Diagrama de Classes
 
 Diagrama de Componentes
 
-https://github.com/Zavaski/proxy-authorization/blob/master/Component%20Diagram1.png?raw=true
+![](https://github.com/Zavaski/proxy-authorization/blob/master/Component%20Diagram1.png?raw=true)
 
 Diagrama de Implantação
 
